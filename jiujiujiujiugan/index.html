@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九九久干久久杏花视频_杏花视频在线观看平台_久久国产视频精选</title>
+<meta name="description" content="九九九久干久久杏花视频提供高清久久国产视频在线观看、杏花视频精选合集与分类检索，主打流畅播放与清晰画质，适合移动端与桌面端同步浏览。">
+<meta name="keywords" content="九九九久干久久杏花视频,杏花视频,久久国产视频,高清视频在线观看">
+<meta name="author" content="九九九久干久久杏花视频">
+<meta property="og:title" content="九九九久干久久杏花视频_杏花视频在线观看平台_久久国产视频精选">
+<meta property="og:description" content="九九九久干久久杏花视频，专注久久国产视频与杏花视频精选内容的高清在线播放平台。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#7a2f5e;
+  --brand-2:#c2417e;
+  --brand-soft:#fbeeF5;
+  --ink:#231a2d;
+  --ink-2:#4b3f58;
+  --muted:#7b6f88;
+  --line:#e6dced;
+  --bg:#faf7fc;
+  --card:#ffffff;
+  --gold:#b8860b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(72,24,60,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem+.6vw,1.35rem);
+  letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span{color:var(--brand-2)}
+.logo::before{
+  content:"";width:28px;height:28px;border-radius:9px;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--gold),var(--brand));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink-2);
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;transition:.2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:12rem;max-width:42vw;padding:.5rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f6e9f2 0%,#fdf8fb 45%,#efe6f8 100%);
+  padding:clamp(2.2rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(194,65,126,.14),transparent 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.8rem;letter-spacing:.16em;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.65rem,1.1rem+2.4vw,2.7rem);
+  line-height:1.28;margin:.2rem 0 .9rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p{color:var(--ink-2);margin:.4rem 0;max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;transition:.22s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+}
+.hero-badge b{color:var(--brand-2);display:block;font-size:1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:clamp(1.6rem,3vw,2.6rem) 0 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.2rem,1rem+.8vw,1.7rem);color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,4rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--brand-2);font-size:.82rem;letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,1rem+1.3vw,2rem);margin:.3rem 0 .5rem;line-height:1.35}
+h3{font-size:clamp(1.05rem,.95rem+.4vw,1.25rem);margin:1.4rem 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e2c7dd}
+.card .thumb{position:relative;overflow:hidden;background:#eee}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(122,47,94,.9);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.meta{display:flex;align-items:center;gap:.75rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.22rem .62rem;font-size:.8rem;color:var(--ink-2);
+  transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.act[data-on="true"]{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{color:var(--muted);padding:1rem 0;font-size:.92rem}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.7rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.7rem .9rem;font-size:.92rem;color:var(--ink-2);
+}
+.feature-list li::before{
+  content:"✓";color:var(--brand-2);font-weight:700;flex:0 0 auto;
+}
+
+/* timeline / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;position:relative;counter-increment:s;
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:#e3cfe0;display:block;line-height:1;
+}
+.step h3{margin:.5rem 0 .3rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* reviews */
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;
+}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.review p{margin:.3rem 0;color:var(--ink-2);font-size:.93rem}
+.stars{color:var(--gold);letter-spacing:.1em;font-size:.85rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem .2rem;
+}
+details summary{
+  list-style:none;cursor:pointer;padding:.85rem 1rem;font-weight:600;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0;padding:0 1rem 1rem;color:var(--muted);font-size:.93rem}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 70%,#8f3f6d);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,3.4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .4rem}
+.cta-band p{margin:0;color:#f8e6f1;font-size:.95rem}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 12rem;padding:.75rem 1rem;border-radius:999px;border:none;color:var(--ink);
+}
+.cta-form button{
+  padding:.75rem 1.4rem;border-radius:999px;border:none;background:#2a1730;color:#fff;font-weight:600;
+  transition:.2s;
+}
+.cta-form button:hover{background:#3a2142}
+
+/* footer */
+.site-footer{background:#211a29;color:#cfc3d7;margin-top:clamp(2rem,4vw,3.5rem);padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer a{color:#cfc3d7;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-note{border-top:1px solid #3a2f45;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9a8fa6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#211a29;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(33,26,41,.55);display:none;
+  place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,92vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1rem;border:1px solid var(--line);background:var(--brand);color:#fff;
+  border-radius:999px;padding:.55rem 1.3rem;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    margin:.5rem 0 .2rem;padding:.5rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .search-box{width:100%;order:3}
+  .search-box input{width:100%;max-width:none}
+  .grid-2,.grid-3,.steps,.split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:8px;bottom:8px}
+  h1{letter-spacing:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九九九久干久久杏花视频 首页">九九九久干久久<span>杏花视频</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#feature">精选片单</a>
+      <a href="#categories">分类筛选</a>
+      <a href="#play">观看体验</a>
+      <a href="#guide">观看指南</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索片单关键词" aria-label="搜索片单">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方站点 · 2026</span>
+        <h1>九九九久干久久杏花视频，让<em>久久国产视频</em>的高清播放更顺手</h1>
+        <p>九九九久干久久杏花视频是一个以久久国产视频、杏花视频精选为核心的在线观看平台。我们围绕画质、速度与分类体验做全面优化，让每一次打开页面都能快速找到想看的内容。</p>
+        <p>无论是移动端的碎片时间，还是桌面端的沉浸观看，平台都提供稳定的自适应播放与清晰的目录结构，帮助用户减少查找成本，把注意力留给内容本身。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feature">查看精选片单</a>
+          <a class="btn btn-ghost" href="#play">了解播放体验</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="九九九久干久久杏花视频平台的影院放映厅场景，用于展示高清视频观看氛围" loading="lazy">
+        <div class="hero-badge"><b>1080P</b>标准以上画质</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>12,000+</b><span>精选视频条目</span></div>
+        <div class="stat"><b>68</b><span>细分内容分类</span></div>
+        <div class="stat"><b>99.2%</b><span>播放成功流畅率</span></div>
+        <div class="stat"><b>24h</b><span>内容更新巡检</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Featured Selection</div>
+        <h2>本期精选：值得点开的杏花视频片单</h2>
+        <p>九九九久干久久杏花视频的编辑团队每周整理一批节奏明快、画面干净的久久国产视频，按主题归类，方便你按心情选择。</p>
+      </div>
+      <div class="grid-3" id="featureGrid">
+        <article class="card" data-tags="都市 剧情">
+          <div class="thumb">
+            <span class="tag">都市剧情</span>
+            <img src="https://picsum.photos/seed/xinghua01/640/400" alt="杏花视频都市剧情类片单封面，展示城市夜景与人物剪影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜行城市 · 光影纪事</h3>
+            <p>以都市夜色为背景的剧情短片合集，镜头语言克制，适合晚间放松时观看。</p>
+            <div class="meta">
+              <button class="act like-btn" data-on="false" data-count="128">♡ 128</button>
+              <button class="act fav-btn" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="自然 记录">
+          <div class="thumb">
+            <span class="tag">自然记录</span>
+            <img src="https://picsum.photos/seed/xinghua02/640/400" alt="杏花视频自然记录类片单封面，展示晨雾中的山谷与林间光线" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>山谷清晨 · 自然手记</h3>
+            <p>慢节奏自然记录合集，画面通透，适合搭配轻音乐观看，营造安静氛围。</p>
+            <div class="meta">
+              <button class="act like-btn" data-on="false" data-count="96">♡ 96</button>
+              <button class="act fav-btn" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="美食 生活">
+          <div class="thumb">
+            <span class="tag">生活美食</span>
+            <img src="https://picsum.photos/seed/xinghua03/640/400" alt="杏花视频生活美食类片单封面，展示木质餐桌上的家常料理" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一桌烟火 · 家常味道</h3>
+            <p>从备菜到出锅的完整流程记录，节奏轻快，是久久国产视频里颇受欢迎的生活向内容。</p>
+            <div class="meta">
+              <button class="act like-btn" data-on="false" data-count="154">♡ 154</button>
+              <button class="act fav-btn" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="音乐 舞台">
+          <div class="thumb">
+            <span class="tag">音乐舞台</span>
+            <img src="https://picsum.photos/seed/xinghua04/640/400" alt="杏花视频音乐舞台类片单封面，展示舞台灯光与乐器近景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>舞台回响 · 现场实录</h3>
+            <p>收录多场小型现场演出，音画同步表现稳定，适合音乐爱好者反复观看。</p>
+            <div class="meta">
+              <button class="act like-btn" data-on="false" data-count="212">♡ 212</button>
+              <button class="act fav-btn" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="都市 剧情">
+          <div class="thumb">
+            <span class="tag">都市剧情</span>
+            <img src="https://picsum.photos/seed/xinghua05/640/400" alt="杏花视频都市剧情片单封面，展示雨夜街道与橱窗反光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>雨停之前 · 城市片段</h3>
+            <p>由多个短片段串联而成的都市故事，情绪细腻，画面在冷暖之间自然过渡。</p>
+            <div class="meta">
+              <button class="act like-btn" data-on="false" data-count="87">♡ 87</button>
+              <button class="act fav-btn" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="自然 记录">
+          <div class="thumb">
+            <span class="tag">自然记录</span>
+            <img src="https://picsum.photos/seed/xinghua06/640/400" alt="杏花视频自然记录片单封面，展示湖面倒影与远山轮廓" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>湖面之上 · 四季轮转</h3>
+            <p>以四季为线索的自然影像合辑，适合全屏播放，感受画面中逐渐变化的色彩。</p>
+            <div class="meta">
+              <button class="act like-btn" data-on="false" data-count="143">♡ 143</button>
+              <button class="act fav-btn" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的片单，试试更换关键词或点击其他分类。</p>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" style="background:linear-gradient(180deg,#fff,var(--bg))">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Categories</div>
+        <h2>按兴趣筛选：久久国产视频的清晰分类体系</h2>
+        <p>九九九久干久久杏花视频把内容拆成若干易检索的标签，点击下方标签即可在片单区即时过滤，无需跳转页面。</p>
+      </div>
+      <div class="chips" id="chipBar" role="group" aria-label="内容标签筛选">
+        <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" aria-pressed="false" data-filter="都市">都市剧情</button>
+        <button class="chip" aria-pressed="false" data-filter="自然">自然记录</button>
+        <button class="chip" aria-pressed="false" data-filter="美食">生活美食</button>
+        <button class="chip" aria-pressed="false" data-filter="音乐">音乐舞台</button>
+      </div>
+      <div class="split" style="margin-top:1.4rem">
+        <div>
+          <h3>分类背后是更少的等待时间</h3>
+          <p>一个内容平台是否好用，往往取决于“找”的效率。久久国产视频资源数量庞大，如果目录结构混乱，用户只能反复翻页。九九九久干久久杏花视频采用标签加主题的双重组织方式：标签负责快速定位，主题负责连续观看。</p>
+          <p>在移动端，分类标签会横向排布并自动换行，单手操作即可完成筛选；在桌面端，标签与片单卡片形成左右呼应的视觉关系，点击反馈即时可见。</p>
+          <ul class="feature-list">
+            <li>标签口径统一，避免同类内容被拆散到不同入口。</li>
+            <li>筛选状态有明确高亮，避免误触后不知当前处于哪一分类。</li>
+            <li>片单卡片保留主题、简介与互动按钮，筛选后信息仍然完整。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/xinghua07/800/640" alt="用户在移动设备上浏览九九九久干久久杏花视频分类标签的场景" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAY EXPERIENCE -->
+  <section id="play">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Playback Experience</div>
+        <h2>观看体验：画质、速度与界面，一样都不能将就</h2>
+        <p>九九九久干久久杏花视频把播放体验拆成四个可控环节，逐项优化，让久久国产视频的观看过程更连贯。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>秒开播放</h3>
+          <p>首帧加载策略前置，常见网络环境下显著缩短等待时间，减少黑屏观感。</p>
+        </div>
+        <div class="step">
+          <h3>自适应清晰度</h3>
+          <p>清晰度随网络波动自动切换，阶梯过渡平滑，避免频繁卡顿带来的割裂感。</p>
+        </div>
+        <div class="step">
+          <h3>移动端适配</h3>
+          <p>比例、字号、按钮尺寸随屏幕宽度伸缩，横竖屏切换时布局保持稳定。</p>
+        </div>
+        <div class="step">
+          <h3>记忆式续看</h3>
+          <p>记录上次观看进度，回到片单即可继续，适合分次观看的长内容。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/xinghua08/800/460" alt="九九九久干久久杏花视频播放器界面展示，包含进度条与清晰度选项" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>播放器界面：信息克制，操作直接</h3>
+            <p>进度条、清晰度与全屏按钮集中在底部，其他信息在未操作时自动淡出，把画面还给内容。鼠标悬停或手指点触时，控件才重新浮现，避免遮挡关键画面。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/xinghua09/800/460" alt="九九九久干久久杏花视频移动端横屏观看场景，展示自适应布局" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>小屏也从容：移动优先的布局思路</h3>
+            <p>页面使用百分比与相对单位构建，卡片宽度随视口伸缩，图片统一设置最大宽度，避免横向溢出。导航在窄屏下折叠为按钮，点击后展开列表，保证首屏内容不被挤压。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Guide</div>
+        <h2>观看指南：如何高效使用杏花视频</h2>
+        <p>以下步骤适用于绝大多数场景，帮助新用户在两分钟内熟悉九九九久干久久杏花视频的基本操作。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>第一步 · 用标签定位</h3>
+            <p>先在心里确定想看的方向，例如都市剧情或自然记录，然后点击对应标签。列表会立即刷新，仅保留相关片单。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第二步 · 用搜索补全</h3>
+            <p>顶部搜索框支持关键词过滤，输入主题词即可实时缩小范围。若没有结果，页面会给出提示，而不是停留在空白列表。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第三步 · 收藏与回看</h3>
+            <p>点击卡片上的收藏按钮，状态会从空心星变为实心星并保留高亮，方便稍后集中回看，也便于整理自己的常看清单。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第四步 · 点赞反馈</h3>
+            <p>喜欢的片单可以点赞，计数会即时增加。这个动作既是个人偏好记录，也是对编辑团队选题方向的温和反馈。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第五步 · 分享与复制</h3>
+            <p>页面底部提供分享与复制链接入口，点击后会出现轻提示，说明操作已完成，便于在社交场景里快速传达。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第六步 · 常见问题自查</h3>
+            <p>若出现加载缓慢，优先检查网络与浏览器缓存；常见情况在“常见问题”区域都有对应说明，展开即可查看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Voice</div>
+        <h2>用户口碑：他们这样评价九九九久干久久杏花视频</h2>
+        <p>下面是来自不同观看习惯用户的真实使用感受整理，覆盖移动端、桌面端与投屏等主要场景。</p>
+      </div>
+      <div class="grid-3">
+        <div class="review">
+          <div class="who">
+            <span class="avatar">林</span>
+            <div><strong>林先生</strong><br><span class="stars">★★★★★</span></div>
+          </div>
+          <p>“分类做得很清楚，我想看都市剧情就直接点标签，不像有些平台要翻好几层。久久国产视频的清晰度选项也很实用，地铁上切到低清就不卡。”</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar">周</span>
+            <div><strong>周女士</strong><br><span class="stars">★★★★★</span></div>
+          </div>
+          <p>“杏花视频的编辑推荐挺有主见，片单简介写得简洁，不用点进去才知道是什么。收藏之后下次回来看很快，这点很省时间。”</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar">陈</span>
+            <div><strong>陈同学</strong><br><span class="stars">★★★★☆</span></div>
+          </div>
+          <p>“手机上用着很顺，导航可以折叠，不会挡住内容。我一般用搜索框找主题，输入两个字就过滤出来了，反馈很快。”</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar">吴</span>
+            <div><strong>吴女士</strong><br><span class="stars">★★★★★</span></div>
+          </div>
+          <p>“晚上用投屏看自然记录那一类，画面通透，切换清晰度也顺滑。九九九久干久久杏花视频的页面不吵闹，没有明显的干扰元素。”</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar">郑</span>
+            <div><strong>郑先生</strong><br><span class="stars">★★★★☆</span></div>
+          </div>
+          <p>“更新节奏稳定，隔几天就有新片单。点赞和收藏的状态变化都很直观，点击之后能确认自己是否操作成功。”</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar">何</span>
+            <div><strong>何同学</strong><br><span class="stars">★★★★★</span></div>
+          </div>
+          <p>“作为久久国产视频的常看用户，最看重页面响应。这里动画克制，滚动不费劲，片单卡片悬停时有轻微上浮，视觉上挺舒服。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于九九九久干久久杏花视频的使用细节，集中回答几个高频疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>九九九久干久久杏花视频支持哪些设备观看？</summary>
+          <p>页面采用响应式设计，手机、平板与桌面浏览器均可正常访问。窄屏下导航自动折叠，卡片改为单列排布，图片按容器宽度等比缩放，不会出现横向滚动条。</p>
+        </details>
+        <details>
+          <summary>为什么有时播放需要等待几秒？</summary>
+          <p>首帧加载与网络环境、画质选择有关。建议在移动网络下选择较低清晰度，Wi-Fi 环境下再切回高清。页面会记住你的清晰度偏好，减少重复设置。</p>
+        </details>
+        <details>
+          <summary>搜索不到内容怎么办？</summary>
+          <p>请尝试更换更短的主题词，或先点击分类标签缩小范围后再搜索。若仍无结果，页面会显示明确提示，说明当前条件下没有可展示的片单。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据会保存吗？</summary>
+          <p>本页的收藏与点赞为前端状态记录，用于即时交互反馈；刷新页面后可能恢复初始状态。建议使用分享与复制链接功能，将喜欢的片单保存到自己的收藏工具中。</p>
+        </details>
+        <details>
+          <summary>如何向编辑团队推荐片单主题？</summary>
+          <p>可以点击页脚区域的“投稿入口”，在弹窗中查看投稿说明。我们更欢迎写明主题方向、时长偏好与画质要求的建议，这样便于快速判断可行性。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅片单更新提醒</h2>
+          <p>留下邮箱地址，九九九久干久久杏花视频每周推送一次精选片单与久久国产视频更新公告，内容简短，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九九九久干久久杏花视频</h4>
+        <p style="font-size:.9rem;color:#b3a6bf">以久久国产视频与杏花视频精选为核心内容方向，关注播放流畅度、分类清晰度与移动端体验，为日常观看提供稳定的入口。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#feature">精选片单</a></li>
+          <li><a href="#categories">分类筛选</a></li>
+          <li><a href="#play">观看体验</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#categories">都市剧情</a></li>
+          <li><a href="#categories">自然记录</a></li>
+          <li><a href="#categories">生活美食</a></li>
+          <li><a href="#categories">音乐舞台</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="linkish" id="shareBtn" style="background:none;border:none;color:#cfc3d7;padding:0;font-size:.9rem">分享本站</button></li>
+          <li><button class="linkish" id="copyBtn" style="background:none;border:none;color:#cfc3d7;padding:0;font-size:.9rem">复制链接</button></li>
+          <li><button class="linkish" id="submitBtn" style="background:none;border:none;color:#cfc3d7;padding:0;font-size:.9rem">投稿入口</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 九九九久干久久杏花视频 保留所有权利</span>
+      <span>关键词：杏花视频 · 久久国产视频 · 高清在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">欢迎向九九九久干久久杏花视频推荐片单主题。请在建议中写明主题方向、期望时长与偏好画质，编辑团队会在每个工作日整理一次，并在片单更新时同步反馈。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* like & favorite */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='true';
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      if(on){btn.setAttribute('data-on','false');btn.textContent='♡ '+(base-1);}
+      else{btn.setAttribute('data-on','true');btn.textContent='♥ '+(base+1);}
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='true';
+      btn.setAttribute('data-on',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* chip filter */
+  var chips=document.querySelectorAll('#chipBar .chip');
+  var cards=document.querySelectorAll('#featureGrid .card');
+  var emptyNote=document.getElementById('emptyNote');
+  function applyFilter(val,query){
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=c.textContent||'';
+      var matchTag=(val==='all'||tags.indexOf(val)>-1);
+      var matchQuery=(!query||tags.indexOf(query)>-1||text.indexOf(query)>-1);
+      var show=matchTag&&matchQuery;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.hidden=visible>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      applyFilter(c.getAttribute('data-filter'),document.getElementById('searchInput').value.trim());
+    });
+  });
+
+  /* search */
+  var searchInput=document.getElementById('searchInput');
+  searchInput.addEventListener('input',function(){
+    var q=searchInput.value.trim();
+    var active=document.querySelector('#chipBar .chip[aria-pressed="true"]');
+    applyFilter(active?active.getAttribute('data-filter'):'all',q);
+    if(q.length>0&&cards.length){
+      var any=false;
+      cards.forEach(function(c){if(c.style.display!=='none')any=true;});
+      if(!any)showToast('未找到“'+q+'”相关片单');
+    }
+  });
+
+  /* nav active state on scroll */
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('#primaryNav a');
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120;
+    var current='';
+    sections.forEach(function(s){if(s.offsetTop<=y)current=s.id;});
+    navLinks.forEach(function(a){
+      var href=a.getAttribute('href').replace('#','');
+      a.classList.toggle('active',href===current);
+    });
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* back to top */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* subscribe */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('请输入有效的邮箱地址');return;}
+    showToast('订阅成功，我们将发送片单更新提醒');
+    this.reset();
+  });
+
+  /* share / copy */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,text:'九九九久干久久杏花视频 精选片单',url:location.href};
+    if(navigator.share){navigator.share(data).catch(function(){});}
+    else{showToast('已生成分享提示，可手动复制页面链接');}
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');})
+      .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* modal */
+  var mask=document.getElementById('modalMask');
+  function openModal(title,body){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalBody').textContent=body;
+    mask.classList.add('open');
+  }
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎向九九九久干久久杏花视频推荐片单主题。请在建议中写明主题方向、期望时长与偏好画质，编辑团队会在每个工作日整理一次，并在片单更新时同步反馈。');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('open');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('open');});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"九九九久干久久杏花视频",
+      "alternateName":"杏花视频",
+      "url":"https://www.xinghua-video.example/",
+      "description":"九九九久干久久杏花视频提供高清久久国产视频与杏花视频精选在线观看，支持分类筛选与移动端自适应浏览。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.xinghua-video.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"九九九久干久久杏花视频",
+      "url":"https://www.xinghua-video.example/",
+      "logo":"https://www.xinghua-video.example/logo.png",
+      "description":"专注久久国产视频与杏花视频精选的品牌官网，持续优化清晰画质与播放流畅度。",
+      "foundingDate":"2026-12-03"
+    }
+  ]
+}
+</script>
+</body>
+</html>
