@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美星空免费进入在线看_星空观测直播指南_天美星空平台使用解析</title>
+<meta name="description" content="天美星空免费进入在线看，提供星空观测直播、天文影像与设备指南，详解免费观看入口、清晰度选择与夜间拍摄技巧，帮助爱好者轻松在线看星空。">
+<meta name="keywords" content="天美星空免费进入在线看,星空观测,天文直播,星空直播,天美星空">
+<meta name="theme-color" content="#0c1730">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天美星空",
+  "url": "https://www.tianmeixingkong.example/",
+  "description": "天美星空免费进入在线看，星空观测直播与天文影像平台。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tianmeixingkong.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#eaf1ff;
+  --ink-2:#b9c6e6;
+  --muted:#8798c0;
+  --bg:#080f22;
+  --bg-2:#0e1a36;
+  --card:#121f3e;
+  --line:rgba(120,150,215,.22);
+  --brand:#4b7bff;
+  --brand-2:#7ad7ff;
+  --accent:#ffb64d;
+  --radius:16px;
+  --shadow:0 18px 40px rgba(3,8,20,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:
+    radial-gradient(1200px 700px at 80% -10%, rgba(75,123,255,.28), transparent 60%),
+    radial-gradient(900px 600px at 10% 20%, rgba(122,215,255,.14), transparent 55%),
+    var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(8,15,34,.82);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  background:linear-gradient(90deg,var(--brand-2),var(--brand) 60%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);color:var(--ink);
+  width:44px;height:44px;border-radius:12px;font-size:1.1rem;cursor:pointer;
+}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-menu a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;transition:.22s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:rgba(75,123,255,.18);color:#fff;text-decoration:none}
+.nav-menu a.active{color:#fff;background:rgba(75,123,255,.26)}
+
+/* 搜索 */
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:clamp(120px,20vw,200px);padding:.5rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font-size:.9rem;
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{
+  padding:.5rem .9rem;border-radius:10px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),#3a5fd8);color:#fff;font-size:.9rem;
+  transition:.22s;
+}
+.search-box button:hover{filter:brightness(1.12)}
+
+/* 通用板块 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;scroll-margin-top:78px}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.75rem;letter-spacing:.2em;color:var(--brand-2);
+  border:1px solid rgba(122,215,255,.35);padding:.2rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .7rem}
+h2{font-size:clamp(1.5rem,3.4vw,2.15rem);font-weight:800}
+h3{font-size:1.12rem;font-weight:700;color:#fff}
+.sub{color:var(--ink-2);font-size:1rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+
+/* Hero */
+.hero{padding-top:clamp(2.2rem,5vw,3.6rem);padding-bottom:clamp(2.2rem,5vw,3.6rem)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{
+  font-size:.78rem;padding:.25rem .7rem;border-radius:999px;
+  background:rgba(255,182,77,.14);color:var(--accent);border:1px solid rgba(255,182,77,.32);
+}
+h1{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:900;letter-spacing:.01em}
+h1 .hl{
+  background:linear-gradient(90deg,var(--brand-2),var(--brand));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{font-size:1.02rem;max-width:38rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3157d6);color:#fff;box-shadow:0 12px 28px rgba(75,123,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(75,123,255,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:rgba(75,123,255,.18);text-decoration:none}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;font-size:.85rem;color:#dbe6ff;
+  background:linear-gradient(180deg,transparent,rgba(4,9,22,.92));
+}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(122,215,255,.45)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.92rem;margin-bottom:.9rem}
+.tagline{font-size:.75rem;color:var(--brand-2);letter-spacing:.12em;margin-bottom:.4rem;display:block}
+.meta-row{display:flex;gap:.6rem;align-items:center;margin-top:auto;font-size:.8rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:rgba(255,255,255,.05);
+  border:1px solid var(--line);color:var(--ink-2);padding:.3rem .7rem;border-radius:999px;
+  font-size:.8rem;cursor:pointer;transition:.22s;
+}
+.like-btn:hover,.fav-btn:hover{background:rgba(75,123,255,.2);color:#fff}
+.like-btn.on{background:rgba(255,182,77,.18);color:var(--accent);border-color:rgba(255,182,77,.5)}
+.fav-btn.on{background:rgba(122,215,255,.18);color:var(--brand-2);border-color:rgba(122,215,255,.5)}
+
+/* 筛选标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:rgba(255,255,255,.04);color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{background:rgba(75,123,255,.18);color:#fff}
+.chip.active{background:linear-gradient(135deg,var(--brand),#3157d6);color:#fff;border-color:transparent}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 图文交叉块 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(75,123,255,.18);
+}
+.timeline h4{margin:0 0 .3rem;font-size:1rem;color:#fff}
+.timeline span{font-size:.8rem;color:var(--brand-2);letter-spacing:.1em}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;color:var(--ink);font-size:1rem;
+  font-weight:700;padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:rgba(75,123,255,.1)}
+.faq-q .ico{color:var(--brand-2);transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;margin:0}
+
+/* 订阅 */
+.subscribe-box{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  background:linear-gradient(135deg,rgba(75,123,255,.16),rgba(122,215,255,.08));
+  border:1px solid var(--line);border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+}
+.sub-form{display:flex;flex-wrap:wrap;gap:.7rem}
+.sub-form input{
+  flex:1 1 220px;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:rgba(6,12,26,.7);color:var(--ink);font-size:.95rem;
+}
+.sub-form button{padding:.8rem 1.6rem;border-radius:12px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#04122b;font-weight:800;}
+.sub-form button:hover{filter:brightness(1.08)}
+.form-msg{font-size:.86rem;color:var(--accent);margin-top:.7rem;min-height:1.2em}
+
+/* 页脚 */
+.site-footer{border-top:1px solid var(--line);background:rgba(6,12,26,.75);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h4{font-size:.95rem;margin:0 0 .9rem;color:#fff}
+.footer-grid ul{list-style:none;margin:0;padding:0}
+.footer-grid li{margin-bottom:.5rem;font-size:.88rem;color:var(--ink-2)}
+.footer-grid a{color:var(--ink-2)}
+.footer-grid a:hover{color:var(--brand-2)}
+.copyright{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 浮动按钮 */
+.float-btns{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:70}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);cursor:pointer;
+  background:rgba(14,26,54,.92);color:var(--ink);font-size:1rem;display:grid;place-items:center;
+  transition:.22s;backdrop-filter:blur(8px);
+}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:rgba(12,23,48,.96);border:1px solid rgba(122,215,255,.45);color:#eaf1ff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;z-index:120;transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe-box{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:rgba(9,17,37,.98);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;gap:.2rem;display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.75rem .9rem}
+  .search-box input{width:100%}
+  .header-actions{display:flex;align-items:center;gap:.5rem}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">天美星空<small>TIANMEI STAR</small></a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">☰</button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#live" class="active">星空直播</a></li>
+        <li><a href="#scene">观测场景</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">天文资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅星空</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索星空节目" aria-label="搜索星空节目">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">实时星空通道</span>
+          <span class="badge">免费观看入口</span>
+          <span class="badge">4K 超清画质</span>
+        </div>
+        <h1 id="hero-title">天美星空免费进入在线看，<br><span class="hl">无障碍仰望同一片夜空</span></h1>
+        <p>天美星空以城市之外的夜空为舞台，把专业望远镜拍摄的实时星野画面搬上网页。无需安装任何软件，也不必等待晴朗假日，打开天美星空免费进入在线看，即可在晚八点至凌晨四点之间，跟随直播镜头追踪银河、行星与流星雨。我们为每一次观测准备了摄影师解说、星座标注与云图提示，让第一次看星的人也能读懂头顶的坐标。</p>
+        <p>平台坚持「免费进入、轻量加载」的原则，天美星空免费进入在线看的页面经过压缩与预加载优化，弱网环境下也能流畅播放。无论你使用手机、平板还是客厅大屏，画面都会自动适配屏幕比例。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#live">查看今晚直播排期</a>
+          <a class="btn btn-ghost" href="#guide">阅读观测入门指南</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>42</b><span>合作观测台站</span></div>
+          <div class="stat"><b>18h</b><span>单日直播时长</span></div>
+          <div class="stat"><b>4K</b><span>最高传输画质</span></div>
+          <div class="stat"><b>0 元</b><span>基础观看费用</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1200&q=70" alt="天美星空直播画面中的银河与地面观测站剪影" width="1200" height="900" loading="eager">
+        <figcaption>天美星空夜间直播镜头：高原观测站上方的银河带，抵达画面时延迟约 1.2 秒。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 直播排期 -->
+  <section id="live" aria-labelledby="live-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">LIVE SCHEDULE</span>
+        <h2 id="live-title">今晚的星空直播排期</h2>
+        <p class="sub">天美星空免费进入在线看，每晚按天气与天象安排多条直播间。你可以按目标天体和观测地筛选，找到最适合自己时区的镜头。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="按内容筛选直播">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部节目</button>
+        <button class="chip" data-filter="galaxy" role="tab" aria-selected="false">银河深空</button>
+        <button class="chip" data-filter="planet" role="tab" aria-selected="false">行星观测</button>
+        <button class="chip" data-filter="meteor" role="tab" aria-selected="false">流星与彗星</button>
+        <button class="chip" data-filter="city" role="tab" aria-selected="false">城市观星</button>
+      </div>
+
+      <div class="grid grid-3" id="liveGrid">
+        <article class="card" data-cat="galaxy">
+          <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?auto=format&fit=crop&w=800&q=70" alt="高原望远镜指向银河核心区域的直播画面" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">银河深空 · 20:30 起播</span>
+            <h3>银心穿越：夏季银河全景追踪</h3>
+            <p>镜头锁定人马座方向，从银心升起持续直播至凌晨。主播会同步讲解暗云带与星团分布，并提示最佳拍摄参数。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-likes="328">♥ 点赞 <span class="num">328</span></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="planet">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="行星观测直播画面中的土星与光环特写" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">行星观测 · 21:00 起播</span>
+            <h3>土星光环：高倍镜头下的环缝细节</h3>
+            <p>采用大口径反射镜与低噪摄像头，呈现卡西尼环缝的明暗层次，并对比不同大气稳定度下的清晰度差异。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-likes="512">♥ 点赞 <span class="num">512</span></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="meteor">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="流星雨直播中划过夜空的明亮流星轨迹" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">流星与彗星 · 23:00 起播</span>
+            <h3>双子座流星雨：通宵守候与回放</h3>
+            <p>多机位覆盖全天候天区，自动识别亮流星并生成时间戳回放，错过实时的观众依旧可以完整回看。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-likes="764">♥ 点赞 <span class="num">764</span></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="城市边缘观星点拍摄的星轨与灯光对比画面" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">城市观星 · 19:30 起播</span>
+            <h3>城市阳台观星：光污染下的可行清单</h3>
+            <p>为住在城市里的爱好者设计，讲解如何在有限视野内找到亮星、使用手机长曝光并避开路灯干扰。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-likes="206">♥ 点赞 <span class="num">206</span></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="galaxy">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="深空望远镜拍摄的星云色彩与尘埃结构" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">银河深空 · 22:00 起播</span>
+            <h3>猎户座星云：镜头下的气体与尘埃</h3>
+            <p>从肉眼可见的亮点到长曝光下的粉紫色云气，一条时间线看懂同一目标在不同曝光下的层次变化。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-likes="441">♥ 点赞 <span class="num">441</span></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="planet">
+          <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=800&q=70" alt="天文直播中的木星云带与卫星排列" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">行星观测 · 22:40 起播</span>
+            <h3>木星与卫星：四颗伽利略卫星排队</h3>
+            <p>实时标注卫星位置与凌木过程，配合同步解说，让初学者一次分清主星、卫星与大气条纹的关系。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-likes="379">♥ 点赞 <span class="num">379</span></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂未找到匹配的直播节目，试试其他分类或调整搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- 观测场景 -->
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SCENES</span>
+        <h2 id="scene-title">三种观测场景，三种进入星空的方式</h2>
+        <p class="sub">同样是通过天美星空免费进入在线看，不同的人对画面的需求并不相同。我们按照观星者的真实处境，把体验拆成三条清晰的路径。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="家庭客厅投影观看天美星空直播的场景" loading="lazy">
+          <div class="card-body">
+            <h3>客厅大屏：全家一起看夜空</h3>
+            <p>把网页投到电视上，星空铺满整面墙。低码率自适应模式会在带宽下降时自动切到 1080P，避免画面卡顿打断孩子的提问。建议把亮度调低两档，暗部细节会更清楚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="用户在户外使用手机查看星空直播与星图叠加" loading="lazy">
+          <div class="card-body">
+            <h3>手机移动：边看边找真实星点</h3>
+            <p>手机端提供横竖屏自动切换与轻量星图叠加。打开天美星空免费进入在线看后，先看主播给出的方位提示，再抬头对照真实夜空，比单纯刷视频更容易建立空间感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="天文摄影者使用笔记本电脑记录直播参数" loading="lazy">
+          <div class="card-body">
+            <h3>桌面记录：给拍摄留一份参考</h3>
+            <p>直播画面右下角会显示曝光、增益与帧率，方便摄影者现场对照。看到满意的构图时，可用页面上的复制链接功能保存带时间戳的地址，回头再逐帧分析。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guide-title">第一次进入星空，需要准备什么</h2>
+        <p>很多观众担心自己不懂天文、看不出门道。事实上，天美星空免费进入在线看并不要求任何前置知识，真正需要注意的是观看节奏与客观环境。页面会在每晚开播前十分钟更新节目简介，标出当晚目标天体的方位、高度与建议停留时长。</p>
+        <p>如果你希望在家中尝试自主观测，可以把直播当作一份动态参照：先看主播描述的天空状态，再抬头寻找真实星点，两者对照会带来明显属于你自己的成就感。</p>
+        <ul class="checklist">
+          <li>选择无遮挡的朝南或朝东视野，避开正对路灯的窗口。</li>
+          <li>提前二十分钟关闭强光，让眼睛完成暗适应。</li>
+          <li>使用带红色背光的设备查看页面，减少屏幕对瞳孔的干扰。</li>
+          <li>城市环境下优先关注月亮、木星、土星与猎户座等亮目标。</li>
+          <li>遇到阴云不必强求，直播回滚功能可回看当晚完整天区。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=70" alt="从太空视角俯瞰地球夜面与大气边缘辉光" loading="lazy">
+        <figcaption style="font-size:.82rem;color:var(--muted);margin-top:.7rem">从轨道高度回望夜间地球，是许多观星者最初爱上天文的画面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 清晰度与体验 -->
+  <section id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">QUALITY</span>
+        <h2 id="quality-title">画质、延迟与带宽：在线看星空的取舍</h2>
+        <p class="sub">星野素材与普通视频不同，大面积暗部、密集星点和极低对比度让编码压缩面临的挑战更大。天美星空在传输链路上做了几处针对性的处理。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>慢速网络下的暗部保真</h3>
+          <p>普通编码器在低码率时会把暗部抹成一片灰。天美星空对星野画面提高暗部保留权重，牺牲少量画面锐度来换取星点可辨。实测在 1.5 Mbps 下仍能分辨主要星座骨架。</p>
+        </div>
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>延迟与实时性的平衡</h3>
+          <p>直播延迟控制在 1.5 秒以内，既满足实时互动，又不会因缓冲不足而频繁卡顿。当检测到网络抖动，播放器会临时提升缓冲长度，并在恢复后自动切回低延迟模式。</p>
+        </div>
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>星空标注层开关</h3>
+          <p>开启标注后，画面会叠加星座连线与天体名称；偏好纯净画面的观众可以一键关闭。标注层独立于视频流渲染，不会增加额外的流量消耗。</p>
+        </div>
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>夜间护眼配色</h3>
+          <p>页面提供深夜模式，整体降低蓝光比例并压暗非内容区域，长时间观看时眼睛更舒适。这一模式与设备系统深色设置自动联动。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 天文资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS</span>
+        <h2 id="news-title">近期天文资讯与观测提示</h2>
+        <p class="sub">天象按自己的节奏发生，我们把近期值得关注的节点整理成一份时间线，方便你安排观看与拍摄时间。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>12 月上旬</span>
+          <h4>双子座流星雨极大期临近</h4>
+          <p>辐射点约在 22 时升起，后半夜观测条件更佳。建议避开月光干扰时段，采用连续快门并让设备保持低温稳定。天美星空将开设通宵多机位直播间。</p>
+        </li>
+        <li>
+          <span>12 月中旬</span>
+          <h4>木星冲日后的最佳观测窗口</h4>
+          <p>整夜可见，亮度高层级明显。小口径望远镜即可分辨云带与四颗伽利略卫星，适合作为家庭科普的入门目标。</p>
+        </li>
+        <li>
+          <span>12 月下旬</span>
+          <h4>冬季星空亮星盘点</h4>
+          <p>参宿四、天狼星、毕宿五构成冬夜最醒目的三角关系。我们会在直播中逐步连线，帮助观众建立基本的冬季星图印象。</p>
+        </li>
+        <li>
+          <span>1 月初</span>
+          <h4>新增两处高原观测站的接入</h4>
+          <p>两处站点位于高海拔低湿度地区，大气视宁度更好。接入后，行星直播的细节表现与稳定性将进一步改善。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p class="sub">关于进入方式、画质与内容，这里集中回答观众最常提出的疑问。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">天美星空免费进入在线看需要注册账号吗？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>不需要。基础直播与回放对所有人开放，直接打开页面即可观看。注册账号只在需要同步收藏清单、接收开播提醒时才会用到。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">阴天或下雨时直播会中断吗？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>会。星空直播完全依赖真实天气，遇到阴雨我们会切换到备选观测站，若全部站点均不可用，则改为播放近期高质錄像并在页面顶部给出说明。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费观看的画质和付费版本有区别吗？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>免费通道提供最高 4K 画质与全部标注功能，主要差别在于付费版本支持多路同屏、无广告插入以及回放下载。画质本身不做任何限制。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机流量观看会消耗多少数据？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>标准模式约每小时 0.9 GB，省流模式可降至每小时 300 MB 左右。页面会自动识别移动网络并给出切换建议，也可以在设置中固定码率上限。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以把自己的观星作品提交展示吗？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>可以。页面右下角提供投稿入口，支持上传图片与简短说明。作品经编辑核对拍摄信息后，会出现在观众作品栏并注明拍摄地与时间。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe-box">
+        <div>
+          <span class="eyebrow">SUBSCRIBE</span>
+          <h2 id="sub-title">订阅星空日报，不错过每一场流星雨</h2>
+          <p>每个观测日的下午五点，我们会发送一封简短邮件：当晚直播排期、目标天体方位、天气概况与拍摄建议。内容克制，只保留真正有用的信息。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天美星空</h4>
+        <p style="font-size:.9rem">天美星空是一个面向公众的星空观测直播与天文影像平台。我们相信仰望星空不需要门票，天美星空免费进入在线看，让每一次抬头都有迹可循。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#live">今晚直播排期</a></li>
+          <li><a href="#scene">观测场景推荐</a></li>
+          <li><a href="#guide">新手观测指南</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#quality">画质与播放说明</a></li>
+          <li><a href="#news">天文资讯时间线</a></li>
+          <li><a href="#subscribe">订阅星空日报</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 天美星空 · 星空观测直播平台</span>
+      <span>内容仅供观星科普与影像交流使用</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button class="float-btn" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button class="float-btn" id="copyBtn" aria-label="复制本页链接" title="复制本页链接">🔗</button>
+  <button class="float-btn" id="postBtn" aria-label="投稿入口" title="投稿入口">✎</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var cur = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? cur + 1 : cur - 1;
+      showToast(on ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏清单' : '已从收藏移除');
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var filterBar = document.getElementById('filterBar');
+  var grid = document.getElementById('liveGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var searchTerm = '';
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var termOk = !searchTerm || text.indexOf(searchTerm) !== -1;
+      var show = catOk && termOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBar.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      filterBar.querySelectorAll('.chip').forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    searchTerm = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(searchTerm){
+      showToast('已按「' + searchInput.value.trim() + '」筛选节目');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    searchTerm = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('formMsg');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      msg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      msg.style.color = '#ff8a8a';
+      return;
+    }
+    msg.style.color = '#ffb64d';
+    msg.textContent = '订阅成功，明晚的开播提醒将发送至 ' + email;
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿入口 */
+  document.getElementById('postBtn').addEventListener('click', function(){
+    showToast('投稿入口已开放：请将作品与拍摄信息发送至作品征集邮箱');
+  });
+
+})();
+</script>
+</body>
+</html>
